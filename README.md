@@ -15,7 +15,7 @@ The point of the project is the part most toy banking examples get wrong:
 is not a field that can drift** — it is whatever the last entry says, and
 `audit` replays every entry from zero to prove the two still agree.
 
-- .NET 8, no third-party runtime dependencies
+- .NET 10, no third-party runtime dependencies
 - 56 tests, 89.6% line coverage / 85.2% branch coverage
 - Warnings are errors, nullable reference types on
 
